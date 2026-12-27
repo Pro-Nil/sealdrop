@@ -14,14 +14,14 @@
   "type": "module",
   "dependencies": {
     "@fastify/static": "^10.1.4",
-    "fastify": "^5.12.5"
+    "fastify": "^5.12.10"
   },
   "devDependencies": {
     "@types/node": "^26.6.3",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.3.289",
     "typescript": "^7.0.2",
-    "vite": "^8.3.1"
+    "vite": "^8.3.3"
   },
   "engines": {
     "node": ">=22.18"
